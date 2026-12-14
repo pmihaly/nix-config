@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792507013,
-        "narHash": "sha256-8tKjSQajD3mUND1GaAuaWTcuyUpgcGsh5V+l4ibzC7U=",
+        "lastModified": 1795823210,
+        "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
         "owner": "ryantm",
         "repo": "agenix",
-        "rev": "5e5b88a0c8e56f291a108c2fe9934054d9745b2e",
+        "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
         "type": "github"
       },
       "original": {
@@ -185,11 +185,11 @@
         "utils": "utils"
       },
       "locked": {
-        "lastModified": 1796424812,
-        "narHash": "sha256-ea7wYJkqFgqdr4+mw1XCdykljxRPCiLioTpwLPr5jXg=",
+        "lastModified": 1796925338,
+        "narHash": "sha256-qXGanHYAkL9Jrm1B95Objemsn1XQRIwNNgLMizboyeM=",
         "owner": "serokell",
         "repo": "deploy-rs",
-        "rev": "34e1c5895f8bfd00e2dfb12548c0041407dce717",
+        "rev": "56ceacc7431bf090cfdb7ac397b95bc0c5d47f9a",
         "type": "github"
       },
       "original": {
@@ -675,11 +675,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1796585493,
-        "narHash": "sha256-BkAWgkeqvWVSRVUJL89/wNuIZHBt6HQCRbQ4Ie2CYIA=",
+        "lastModified": 1797216982,
+        "narHash": "sha256-VydfdMgbFdhld82pVYpY3U2pvQvbEVEIJk1F5MDgfKE=",
         "owner": "NousResearch",
         "repo": "hermes-agent",
-        "rev": "a9994c56650480a17dd16d448819010c86a986d9",
+        "rev": "67a05a23d66cb4b65d386626aaf47ebfc3430830",
         "type": "github"
       },
       "original": {
