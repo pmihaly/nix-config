@@ -163,11 +163,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1793418699,
-        "narHash": "sha256-+RpTlcdh9KqZ+ZiLkNSTvibQWm935EcIdBzRPCTFsrQ=",
+        "lastModified": 1798120042,
+        "narHash": "sha256-OF24AGNBAzo46raRPbYagAlIXutoG8zq9kwn0zvukt0=",
         "owner": "lnl7",
         "repo": "nix-darwin",
-        "rev": "ff0e21a414d4547183396da1b44a66f2577b65e9",
+        "rev": "01dde221faa09bec1d8a34520c7dfba645eacb13",
         "type": "github"
       },
       "original": {
@@ -753,7 +753,7 @@
     "homer-shield": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-7JM6brmPvdqVaF/3oX69sN9TfxhrZ69Y/4IqVh9yJjM=",
+        "narHash": "sha256-z/137n/FUzTNKKM1DKunsmZibO88XfpJOtkpYLuDhik=",
         "type": "file",
         "url": "https://img.shields.io/github/v/release/bastienwirtz/homer.json"
       },
